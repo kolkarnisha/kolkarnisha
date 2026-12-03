@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=Kolkar%20Nisha&fontSize=72&fontColor=00F5FF&fontAlignY=38&animation=fadeIn&desc=Python%20Full%20Stack%20%E2%80%A2%20FastAPI%20%E2%80%A2%20Django%20%E2%80%A2%20Generative%20AI&descSize=20&descColor=C4B5FD&descAlignY=62&stroke=7C3AED&strokeWidth=1" alt="Kolkar Nisha - Python Full Stack and AI Engineer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api? type=venom&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=Kolkar%20Nisha&fontSize=72&fontColor=00F5FF&fontAlignY=38&animation=fadeIn&desc=Python%20Full%20Stack%20%E2%80%A2%20FastAPI%20%E2%80%A2%20Django%20%E2%80%A2%20Generative%20AI&descSize=20&descColor=C4B5FD&descAlignY=62&stroke=7C3AED&strokeWidth=1" alt="Kolkar Nisha - Python Full Stack and AI Engineer"/>
 
 <a href="https://github.com/kolkarnisha">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=820&height=50&lines=Python+Full+Stack+Engineer;FastAPI+%26+Django+Specialist;AI+%26+LLM+Builder;Backend+Engineer+%7C+API+Architect;Open+Source+Developer;Problem+Solver+%E2%80%A2+Fast+Learner" alt="Typing animation"/>
